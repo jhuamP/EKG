@@ -1,0 +1,16 @@
+.venv/
+workspace/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.jpg
+*.jpeg
+*.png
+*.xlsx
+
+.env
+.env.*
+work/
+outputs/
+*.zip
+docs/VALIDACION.md

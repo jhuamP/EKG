@@ -1,0 +1,3 @@
+# Instrucciones para mantener el proyecto
+
+Objetivo: medir puntos y distancias verificables sobre ECG originales, no reproducir valores del Excel por ajuste. Mantener un solo flujo: `geometry` → `trace` → `measure` → `pipeline` → `export`. `server.py` contiene transporte y persistencia; `web/` contiene únicamente presentación y edición. No implementar fórmulas duplicadas en JS. Toda corrección debe llamar a `compute`. No borrar los originales, versiones previas ni resultados válidos ante fallos. Mantener huecos como valores ausentes. No prometer resultados clínicos. Antes de añadir funcionalidad, ejecutar `python -m pytest -q` y revisar `docs/PROTOCOLO.md`. No añadir datos privados ni modelos sin licencia y pruebas verificadas.

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ecg-medicion-pro
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: ECG_DEMO_PASSWORD
+        generateValue: true
