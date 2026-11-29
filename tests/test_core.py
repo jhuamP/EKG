@@ -1,0 +1,122 @@
+import io,math,json
+import numpy as np,cv2,pytest
+from openpyxl import load_workbook
+from ecg.geometry import grid,regions
+from ecg.trace import extract
+from ecg.measure import compute,delineate
+from ecg.pipeline import analyze,save,revise
+from ecg.export import export
+
+from ecg.demo import sample_image as fixture
+
+def marks():return {'P_inicio':[10,40],'P_pico':[17,32],'P_fin':[24,40],'base_P':[10,40],'QRS_inicio':[30,40],'R':[36,12],'QRS_fin':[43,40],'T_inicio':[49,40],'T_pico':[60,25],'T_fin':[80,40],'base_T':[80,40],'base_ST':[28,40],'ST':[46,38],'R_siguiente':[136,12]}
+def test_units():
+    v,e=compute(marks(),{'x':5,'y':5},25,10);assert v['P_s']==pytest.approx(.112);assert v['P_mV']==pytest.approx(.16);assert v['PR_ms']==160;assert v['QRS_ms']==104;assert v['ST_mm']==.4;assert v['T_mm']==3;assert v['QT_ms']==400;assert v['RR_ms']==800;assert v['FC']==75;assert v['QTc_ms']==pytest.approx(400/math.sqrt(.8));assert e['P_s']['pixels']==14
+
+def test_missing_calibration():
+    v,_=compute(marks(),{'x':None,'y':5},None,None);assert v['P_s'] is None and v['P_mV'] is None and v['ST_mm']==.4
+
+def test_negative_p():
+    m=marks();m['P_pico']=[17,46];assert compute(m,{'x':5,'y':5},25,10)[0]['P_mV']==-.12
+
+def test_grid():
+    c=grid(fixture());assert c['x']==pytest.approx(5,rel=.04);assert c['y']==pytest.approx(5,rel=.04)
+
+def test_trace_gaps_and_extrema():
+    im=np.full((120,160,3),255,np.uint8);cv2.line(im,(5,60),(65,60),(0,0,0),1);cv2.line(im,(65,60),(66,5),(0,0,0),1);cv2.line(im,(66,5),(67,108),(0,0,0),1);cv2.line(im,(67,108),(68,60),(0,0,0),1);cv2.line(im,(68,60),(90,60),(0,0,0),1);cv2.line(im,(110,60),(150,60),(0,0,0),1)
+    t=extract(im,[0,0,160,120],60);assert min(x for x in t['low'] if x is not None)<=5;assert max(x for x in t['high'] if x is not None)>=108;assert t['y'][100] is None
+
+def test_end_to_end(tmp_path):
+    im=fixture();_,buf=cv2.imencode('.png',im);s=analyze(buf.tobytes(),'SINTETICO',{'speed':25,'gain':10,'ocr':False});assert len(s['leads'])==13;assert sum(len(l['beats']) for l in s['leads'].values())>0
+    save(tmp_path,s,buf.tobytes()); assert (tmp_path/s['id']/'original').exists();json.loads((tmp_path/s['id']/'result.json').read_text());
+    w=load_workbook(io.BytesIO(export([s])));assert 'D2' in w.sheetnames and 'Control' in w.sheetnames;assert w['D2']['F2'].value.startswith('=IF(COUNT');assert w['D2']['A2'].value=='SINTETICO'
+
+def test_revision_preserves_previous():
+    s={'width':200,'height':100,'cal':{'x':5,'y':5},'speed':25,'gain':10,'leads':{'II':{'beats':[{'marks':{},'values':{'P_s':.1}}]}}};revise(s,'II',0,marks());assert s['leads']['II']['history'][0]['previous']['values']['P_s']==.1;assert s['leads']['II']['beats'][0]['origin']=='corregido por usuario'
+    m=marks();m['P_fin']=[5,40]
+    with pytest.raises(ValueError):revise(s,'II',0,m)
+
+def test_independent_axes_and_failed_evidence():
+    v,e=compute(marks(),{'x':5,'y':5},None,10)
+    assert v['P_mV']==.16 and v['T_mm']==3 and v['ST_mm']==.4
+    assert v['RR_ms'] is None and e['RR_ms']['pixels']==100 and e['RR_ms']['mm']==20
+    assert 'velocidad' in e['RR_ms']['reason'] and 'velocidad' in e['QTcF_ms']['reason']
+    v,e=compute(marks(),{'x':5,'y':None},25,None)
+    assert v['RR_ms']==800 and v['QTcF_ms']==pytest.approx(400/.8**(1/3))
+    assert 'escala Y' in e['P_mV']['reason'] and 'ganancia' in e['P_mV']['reason']
+
+
+@pytest.mark.parametrize('axis,mm', [('x',1),('x',5),('y',10)])
+def test_graphical_scale(axis,mm):
+    pts=[[100,100],[100+(6*mm if axis=='x' else 0),100+(6*mm if axis=='y' else 0)]]
+    data=cv2.imencode('.png',fixture())[1].tobytes()
+    s=analyze(data,'regla',{'speed':25,'gain':10,'ocr':False,'rulers':{axis:{'points':pts,'mm':mm}}})
+    assert s['cal'][axis]==6 and s['cal']['rulers'][axis]['points']==pts
+
+
+def test_trace_excludes_text_and_gap():
+    im=np.full((120,320,3),255,np.uint8)
+    cv2.putText(im,'NOTA 123',(8,30),cv2.FONT_HERSHEY_SIMPLEX,.72,(10,10,10),1)
+    cv2.line(im,(20,75),(145,75),(0,0,0),1)
+    cv2.line(im,(174,75),(297,75),(0,0,0),1)
+    t=extract(im,[0,0,320,120],75)
+    assert all(z is None or z==75 for z in t['y']) and not any(z is not None for z in t['y'][148:170])
+
+
+def test_biphasic_and_missing_speed():
+    x=np.arange(750);raw=np.zeros(750)
+    for p in range(75,700,105):
+        for delay,height,width in [(-24,-7,3),(-15,5,2),(0,42,2),(5,-18,2),(31,14,5),(44,-8,3)]:
+            raw+=height*np.exp(-.5*((x-p-delay)/width)**2)
+    t={'x0':0,'y':(80-raw).tolist()}
+    bs=delineate(t,{'x':5,'y':5},None,10,0)
+    assert 0<len(bs)<=3
+    assert any(b['values']['P_mV'] is not None and b['values']['T_mm'] is not None for b in bs)
+    assert all(b['values']['RR_ms'] is None for b in bs)
+    assert any('T_segundo' in b['marks'] or 'P_segundo' in b['marks'] for b in bs)
+    t['y'][280:400]=[None]*120
+    for b in delineate(t,{'x':5,'y':5},25,10):
+        xs=[p[0] for p in b['marks'].values()]
+        assert max(xs)<280 or min(xs)>=400
+
+
+def test_revising_r_updates_preceding_rr_and_rate():
+    m=marks()
+    n={key:[x+100,y] for key,(x,y) in m.items()}
+    bs=[{'marks':v,'values':compute(v,{'x':5,'y':5},25,10)[0]} for v in (m,n)]
+    study={'width':350,'height':100,'cal':{'x':5,'y':5},'speed':25,'gain':10,'leads':{'II':{'beats':bs}}}
+    revise(study,'II',1,{**n,'R':[139,12]})
+    assert bs[0]['marks']['R_siguiente']==[139,12]
+    assert bs[0]['values']['RR_ms']==824
+    assert bs[0]['values']['FC']==pytest.approx(60/.824)
+
+
+def test_recalibration_moves_rule_based_st():
+    m=marks();m['T_inicio']=[62,40]
+    item={'beats':[{'marks':m,'values':{},'origin':'corregido por usuario','st_source':'regla'}],
+          'trace':{'x0':0,'y':[38.0]*200}}
+    study={'width':200,'height':100,'cal':{'x':10,'y':5},'st':60,'speed':25,'gain':10,'leads':{'II':item}}
+    m['T_pico']=[70,25]
+    revise(study,'II',0,m,recalibrating=True)
+    assert item['beats'][0]['marks']['ST']==[58,38]
+
+
+def test_real_strip_if_available():
+    from pathlib import Path
+    from ecg.geometry import decode
+    root=Path(__file__).resolve().parents[1]/'workspace'
+    ref=root/'referencia-prueba.txt'
+    if not ref.exists():pytest.skip('Referencia de regresión local no configurada')
+    image=root/ref.read_text(encoding='ascii').strip()/'original' 
+    if not image.exists():pytest.skip('Original local de la verificación visual no disponible')
+    s=analyze(image.read_bytes(),'control',{'speed':25,'gain':10,'ocr':False})
+    t=s['leads']['II ritmo']
+    assert t['region']['roi'][0]>290 and t['region']['roi'][2]<1810
+    assert s['cal']['x']==pytest.approx(5.93,abs=.1)
+    assert any(abs(b['values']['RR_ms']-709)<20 for b in t['beats'] if b['values']['RR_ms'])
+    assert any(b['marks']['R'][1]>595 for b in t['beats'])
+    assert all('trace' in item for item in s['leads'].values())
+
+
+def test_no_qtc_without_rr():
+    m=marks();del m['R_siguiente'];assert compute(m,{'x':5,'y':5},25,10)[0]['QTc_ms'] is None
