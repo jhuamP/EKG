@@ -19,7 +19,10 @@ def export(studies):
         name={'I':'D1','II':'D2','III':'D3'}.get(lead,lead);s=w.create_sheet(name);s.append(HEADERS[name]+['Derivación T alta','Observaciones']);sheets[lead]=s
     audit=w.create_sheet('Control');audit.append(['Código','Derivación','Ciclo','Origen','Parámetro','Valor','Estado / advertencias','X px/mm','Y px/mm','Velocidad','Ganancia','Puntos y fórmula'])
     for st in studies:
-        name=safe(st['name']); items=st['leads']; rhythm=items.get('II ritmo') or items.get('II') or {}; rb=rhythm.get('beats',[])
+        name=safe(st['name']); items=st['leads']
+        rb=items.get('II ritmo',{}).get('beats',[])
+        if not any(b.get('values',{}).get('FC') is not None for b in rb):
+            rb=items.get('II',{}).get('beats',[])
         vals=[b.get('values',{}).get('FC') for b in rb][:3];vals+=(3-len(vals))*[None]; r=g.max_row+1
         g.append([name,None,None,*vals,f'=IF(COUNT(D{r}:F{r})=0,"",AVERAGE(D{r}:F{r}))',None,None,None,None])
         # Pick highest mean positive T in evaluable leads; never imply a cross-lead time match.
