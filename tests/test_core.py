@@ -104,7 +104,8 @@ def test_recalibration_moves_rule_based_st():
 def test_real_strip_if_available():
     from pathlib import Path
     from ecg.geometry import decode
-    root=Path(__file__).resolve().parents[1]/'workspace'
+    import os
+    root=Path(os.environ.get('ECG_TEST_WORKSPACE') or Path(__file__).resolve().parents[1]/'workspace')
     ref=root/'referencia-prueba.txt'
     if not ref.exists():pytest.skip('Referencia de regresión local no configurada')
     image=root/ref.read_text(encoding='ascii').strip()/'original' 
@@ -120,3 +121,28 @@ def test_real_strip_if_available():
 
 def test_no_qtc_without_rr():
     m=marks();del m['R_siguiente'];assert compute(m,{'x':5,'y':5},25,10)[0]['QTc_ms'] is None
+
+
+def test_export_uses_ii_when_rhythm_has_no_rate():
+    from io import BytesIO
+    from openpyxl import load_workbook
+    from ecg.export import export
+    cal={'x':5,'y':5}
+    beat={'values':{'FC':75},'marks':{},'warnings':[]}
+    study={'name':'control','cal':cal,'speed':25,'gain':10,'highest_t':None,
+           'leads':{'II':{'beats':[beat]},'II ritmo':{'beats':[{'values':{'FC':None}}]}}}
+    assert load_workbook(BytesIO(export([study])))['Datos generale']['D2'].value==75
+
+def test_st_does_not_cross_a_gap_after_recalibration():
+    m=marks()
+    m['T_inicio']=[62,40]
+    m['T_pico']=[70,25]
+    ys=[38.0]*200
+    ys[49:54]=[None]*5
+    item={'beats':[{'marks':m,'origin':'corregido por usuario','st_source':'regla'}],
+          'trace':{'x0':0,'y':ys}}
+    study={'width':200,'height':100,'cal':{'x':10,'y':5},'st':60,'speed':25,'gain':10,'leads':{'II':item}}
+    revise(study,'II',0,m,recalibrating=True)
+    beat=item['beats'][0]
+    assert beat['values']['ST_mm'] is None and beat['evidence']['ST_mm']['reason']
+    assert beat['values']['QRS_ms'] is not None
