@@ -1,7 +1,7 @@
 from .geometry import decode, grid, regions, LEADS, settings_ocr
 from .trace import extract
 from .measure import delineate,compute,st_position
-import hashlib, json, os, math
+import hashlib, json, os, math, uuid
 from pathlib import Path
 
 def analyze(data,name,options=None):
@@ -51,7 +51,7 @@ def summarize(study):
     candidates=[]
     for lead,item in study['leads'].items():
         scored=[(b['score'],-i) for i,b in enumerate(item['beats']) if b.get('score') is not None]
-        item['best_index']=-max(scored)[1] if scored else None
+        item['best_index']=-max(scored)[1] if scored else next((i for i,b in enumerate(item['beats']) if b.get('marks')),None)
         for i,b in enumerate(item['beats']):
             v=b.get('values',{}).get('T_mm')
             if lead in LEADS and v is not None:
@@ -103,7 +103,12 @@ def revise(study,lead,index,marks,check_region=True,recalibrating=False):
         rate=(study['cal'].get('x') or 0)*(study.get('speed') or 0)
         if end and (rate or offset==0):
             x=st_position(end[0],rate,offset);j=x-trace.get('x0',0)
-            if 0<=j<len(trace.get('y',[])) and trace['y'][j] is not None and j not in trace.get('unsafe',[]) and ('T_inicio' not in marks or x<marks['T_inicio'][0]):
+            start=int(round(end[0]))-trace.get('x0',0)
+            ys=trace.get('y',[])
+            if (0<=start<=j<len(ys) and ys[j] is not None
+                    and not any(start<=k<=j for k in trace.get('unsafe',[]))
+                    and not any(ys[k:k+3]==[None,None,None] for k in range(start,j-1))
+                    and ('T_inicio' not in marks or x<marks['T_inicio'][0])):
                 marks['ST']=[x,trace['y'][j]]
     values,evidence=compute(marks,study['cal'],study['speed'],study['gain']); beat={'marks':marks,'values':values,'evidence':evidence,'origin':'corregido por usuario','score':None,'warnings':['Revisión humana registrada; no equivale a validación clínica']}
     beat['st_source']=st_source
@@ -124,4 +129,5 @@ def revise(study,lead,index,marks,check_region=True,recalibrating=False):
 def save(root,study,data=None):
     folder=Path(root)/study['id'];folder.mkdir(parents=True,exist_ok=True)
     if data is not None and not (folder/'original').exists():(folder/'original').write_bytes(data)
+    study['revision']=uuid.uuid4().hex
     tmp=folder/'result.tmp';tmp.write_text(json.dumps(study,ensure_ascii=False,allow_nan=False),encoding='utf8');os.replace(tmp,folder/'result.json')

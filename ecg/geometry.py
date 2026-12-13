@@ -290,11 +290,15 @@ def regions(im,cal,speed,layout='3x4',prepared=None,read_labels=False):
 def settings_ocr(im,box=None,footer=None):
     exe=tesseract_path()
     if not exe:
-        return {},'Tesseract local no disponible'
+        return {},'Tesseract local no disponible · sin lectura de velocidad (mm/s) ni ganancia (mm/mV)'
     x,y,r,b=box or paper(im); h=b-y
     votes={'speed':set(),'gain':set()}
     pats={'speed':r'(?<![\w.,])(12[.,]5|25|50|100)\s*m[mn]\s*[/|:]?[^a-z0-9\s]{0,2}\s*s(?:ec)?\b',
           'gain':r'(?<![\w.,])(2[.,]5|5|10|20)\s*m[mn]\s*[/|:\-]?\s*mv{1,2}\b'}
+    def collect(txt):
+        txt=re.sub(r'(?<!\w)[il1][o0](?=\s*m)','10',txt,flags=re.I)
+        for key,pat in pats.items():
+            votes[key].update(float(v.replace(',','.')) for v in re.findall(pat,txt,re.I))
     crops=[im[max(0,b-int(h*.12)):min(im.shape[0],b+int(h*.008)),x:r]]
     if footer is not None:
         mid,slope,cy,step=footer
@@ -344,11 +348,23 @@ def settings_ocr(im,box=None,footer=None):
                 if proc.returncode:
                     continue
                 txt=proc.stdout.decode(errors='ignore').lower()
-                txt=re.sub(r'(?<!\w)[il1][o0](?=\s*m)','10',txt,flags=re.I)
-                for key,pat in pats.items():
-                    votes[key].update(float(v.replace(',','.')) for v in re.findall(pat,txt,re.I))
+                collect(txt)
                 if all(len(v)==1 for v in votes.values()):break
             if all(len(v)==1 for v in votes.values()):break
+        if footer is not None and any(not values for values in votes.values()):
+            # Retry only short footer lines. Keep the printed character aspect ratio.
+            for crop in crops[1:-1]:
+                if crop.shape[1] < 4*crop.shape[0]:
+                    continue
+                gray=crop.max(2)
+                for interpolation in (cv2.INTER_CUBIC,cv2.INTER_LANCZOS4):
+                    src=cv2.resize(gray,None,fx=3,fy=3,interpolation=interpolation)
+                    _,src=cv2.threshold(src,0,255,cv2.THRESH_BINARY+cv2.THRESH_OTSU)
+                    proc=subprocess.run([exe,'stdin','stdout','--psm','7'],input=cv2.imencode('.png',src)[1].tobytes(),capture_output=True,timeout=10)
+                    if proc.returncode:continue
+                    txt=proc.stdout.decode(errors='ignore').lower()
+                    collect(txt)
+                if all(len(values)==1 for values in votes.values()):break
     except (OSError,subprocess.TimeoutExpired):
         note='OCR interrumpido'
     else:
