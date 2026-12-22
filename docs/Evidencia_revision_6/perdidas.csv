@@ -1,0 +1,273 @@
+﻿ECG,derivacion,parametro,motor3,motor4,motor5,incidencias_actuales
+2,I,ST_mm,2,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+2,I,ST_x_mm,2,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+2,V4,RR_ms,1,0,0,Cambio de polaridad. Revisar referencias equivalentes · Falta segundo complejo ventricular (R_siguiente) | El siguiente extremo no tiene evidencia ventricular suficiente · Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+2,V4,QTcF_ms,1,0,0,Cambio de polaridad. Revisar referencias equivalentes · RR_ms — Falta segundo complejo ventricular (R_siguiente) | El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+2,II,T_ms,3,2,2,Cambió la selección o el número de ciclos delimitables
+2,II,QT_ms,3,2,2,Cambió la selección o el número de ciclos delimitables
+2,II,RR_ms,2,0,0,El siguiente extremo no tiene evidencia ventricular suficiente · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+2,II,QTcF_ms,2,0,0,El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+2,II,ST_mm,2,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+2,II,ST_x_mm,2,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+2,V6,RR_ms,2,1,1,El siguiente extremo no tiene evidencia ventricular suficiente · Falta segundo complejo ventricular (R_siguiente)
+2,V6,QTcF_ms,2,1,1,El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+2,V6,ST_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+2,V6,ST_x_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+4,V5,ST_x_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+4,V6,T_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1634. Se excluye el pico ambiguo de x=1663 | Posible complejo cortado en x=1833. Se excluye el pico ambiguo de x=1865 | Sin complejo ventricular delimitable en tinta continua
+4,V6,QT_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1634. Se excluye el pico ambiguo de x=1663 | Posible complejo cortado en x=1833. Se excluye el pico ambiguo de x=1865 | Sin complejo ventricular delimitable en tinta continua
+4,V6,ST_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1634. Se excluye el pico ambiguo de x=1663 | Posible complejo cortado en x=1833. Se excluye el pico ambiguo de x=1865 | Sin complejo ventricular delimitable en tinta continua
+4,V6,ST_x_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1634. Se excluye el pico ambiguo de x=1663 | Posible complejo cortado en x=1833. Se excluye el pico ambiguo de x=1865 | Sin complejo ventricular delimitable en tinta continua
+5,V1,T_ms,2,1,1,"T · picos incompatibles en las dos escalas · Punto sin identificar (T_inicio, T_fin) | T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)"
+5,V1,QT_ms,2,1,1,T · picos incompatibles en las dos escalas · Punto sin identificar (T_fin) | T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin)
+5,V1,QTcF_ms,2,1,1,T · picos incompatibles en las dos escalas · QT_ms — Punto sin identificar (T_fin) | T · segmento interrumpido o sin retorno verificable de T · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+5,V4,ST_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+5,V4,ST_x_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+5,V6,T_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1701. Se excluye el pico ambiguo de x=1744 | Posible complejo cortado en x=1849. Se excluye el pico ambiguo de x=1892 | Sin complejo ventricular delimitable en tinta continua
+5,V6,QT_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1701. Se excluye el pico ambiguo de x=1744 | Posible complejo cortado en x=1849. Se excluye el pico ambiguo de x=1892 | Sin complejo ventricular delimitable en tinta continua
+5,V6,ST_mm,2,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1701. Se excluye el pico ambiguo de x=1744 | Posible complejo cortado en x=1849. Se excluye el pico ambiguo de x=1892 | Sin complejo ventricular delimitable en tinta continua
+5,V6,ST_x_mm,2,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1701. Se excluye el pico ambiguo de x=1744 | Posible complejo cortado en x=1849. Se excluye el pico ambiguo de x=1892 | Sin complejo ventricular delimitable en tinta continua
+6,V2,ST_x_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+6,III,ST_mm,2,1,1,Punto sin identificar (base_ST)
+6,V6,ST_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+6,V6,ST_x_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+7,aVR,ST_mm,2,1,1,Punto sin identificar (base_ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+7,V5,T_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+7,V5,QT_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+7,V5,ST_mm,3,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+7,V5,ST_x_mm,3,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+7,III,T_ms,3,2,2,"T · sin extremos y flancos verificables · Punto sin identificar (T_inicio, T_fin)"
+7,III,QT_ms,3,2,2,T · sin extremos y flancos verificables · Punto sin identificar (T_fin)
+7,III,QTcF_ms,2,1,1,T · sin extremos y flancos verificables · QT_ms — Punto sin identificar (T_fin) | No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+7,aVF,ST_mm,2,1,1,Punto sin identificar (base_ST)
+7,V3,T_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+7,V3,QT_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+7,V3,ST_mm,3,0,0,Sin complejo ventricular delimitable en tinta continua
+7,V3,ST_x_mm,3,0,0,Sin complejo ventricular delimitable en tinta continua
+7,V6,T_ms,3,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1637. Se excluye el pico ambiguo de x=1678 | Posible complejo cortado en x=1750. Se excluye el pico ambiguo de x=1788
+7,V6,QT_ms,3,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1637. Se excluye el pico ambiguo de x=1678 | Posible complejo cortado en x=1750. Se excluye el pico ambiguo de x=1788
+8,aVF,T_ms,2,1,1,"T · picos incompatibles en las dos escalas · Punto sin identificar (T_inicio, T_fin)"
+8,aVF,QT_ms,2,1,1,T · picos incompatibles en las dos escalas · Punto sin identificar (T_fin)
+8,aVF,ST_mm,3,2,2,Cambió la selección o el número de ciclos delimitables
+8,aVF,ST_x_mm,3,2,2,Cambió la selección o el número de ciclos delimitables
+11,aVR,T_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+11,aVR,QT_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+11,aVR,ST_x_mm,1,0,0,Sin complejo ventricular delimitable en tinta continua
+11,aVF,T_ms,3,2,2,"T · sin extremos y flancos verificables · Punto sin identificar (T_inicio, T_fin)"
+11,aVF,QT_ms,3,2,2,T · sin extremos y flancos verificables · Punto sin identificar (T_fin)
+11,aVF,RR_ms,2,1,1,Cambio de polaridad. Revisar referencias equivalentes · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+11,aVF,QTcF_ms,2,1,1,T · sin extremos y flancos verificables · Cambio de polaridad. Revisar referencias equivalentes · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+11,V3,ST_x_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+12,II,T_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+12,II,QT_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+12,II,ST_mm,1,0,0,Sin complejo ventricular delimitable en tinta continua
+12,II,ST_x_mm,1,0,0,Sin complejo ventricular delimitable en tinta continua
+13,aVR,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+13,aVR,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+13,V1,ST_mm,3,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+13,V1,ST_x_mm,3,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+13,II,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+13,II,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+13,aVF,RR_ms,3,2,2,No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+14,II ritmo,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+14,II ritmo,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+15,V2,RR_ms,1,0,0,Interrupción o salto antes de otra referencia verificable · Falta segundo complejo ventricular (R_siguiente) | Posible complejo cortado en x=1218. Se excluye el pico ambiguo de x=1260 | Posible complejo cortado en x=1367. Se excluye el pico ambiguo de x=1409
+15,V2,ST_mm,3,1,1,Posible complejo cortado en x=1218. Se excluye el pico ambiguo de x=1260 | Posible complejo cortado en x=1367. Se excluye el pico ambiguo de x=1409
+15,V2,ST_x_mm,3,1,1,Posible complejo cortado en x=1218. Se excluye el pico ambiguo de x=1260 | Posible complejo cortado en x=1367. Se excluye el pico ambiguo de x=1409
+15,aVF,T_ms,1,0,0,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)"
+15,aVF,QT_ms,1,0,0,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin)
+15,V3,ST_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+15,V3,ST_x_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+15,V6,ST_mm,2,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+15,V6,ST_x_mm,2,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+15,II ritmo,ST_mm,2,1,1,Punto sin identificar (base_ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+16,V4,T_ms,2,1,1,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1772. Se excluye el pico ambiguo de x=1804"
+16,V4,QT_ms,2,1,1,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1772. Se excluye el pico ambiguo de x=1804
+16,V4,ST_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1772. Se excluye el pico ambiguo de x=1804
+16,V4,ST_x_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1772. Se excluye el pico ambiguo de x=1804
+16,V2,ST_mm,3,2,2,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1283. Se excluye el pico ambiguo de x=1317
+16,V2,ST_x_mm,3,2,2,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1283. Se excluye el pico ambiguo de x=1317
+16,V5,T_ms,3,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1521. Se excluye el pico ambiguo de x=1556 | Sin complejo ventricular delimitable en tinta continua
+16,V5,QT_ms,3,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1521. Se excluye el pico ambiguo de x=1556 | Sin complejo ventricular delimitable en tinta continua
+16,V5,ST_mm,2,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1521. Se excluye el pico ambiguo de x=1556 | Sin complejo ventricular delimitable en tinta continua
+16,V5,ST_x_mm,2,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1521. Se excluye el pico ambiguo de x=1556 | Sin complejo ventricular delimitable en tinta continua
+16,III,ST_mm,3,1,1,Cambió la selección o el número de ciclos delimitables
+16,III,ST_x_mm,3,1,1,Cambió la selección o el número de ciclos delimitables
+16,V6,T_ms,3,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+16,V6,QT_ms,3,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+16,V6,ST_mm,3,0,0,Punto sin identificar (base_ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+16,V6,ST_x_mm,3,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+16,II ritmo,ST_mm,3,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+16,II ritmo,ST_x_mm,3,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+18,II,T_ms,1,0,0,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)"
+18,II,QT_ms,1,0,0,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin)
+18,II,RR_ms,1,0,0,No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+18,II,QTcF_ms,1,0,0,T · segmento interrumpido o sin retorno verificable de T · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+18,II,ST_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+18,II,ST_x_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+18,aVF,T_ms,2,1,1,Cambió la selección o el número de ciclos delimitables
+18,aVF,QT_ms,2,1,1,Cambió la selección o el número de ciclos delimitables
+18,aVF,RR_ms,1,0,0,El siguiente extremo no tiene evidencia ventricular suficiente · Falta segundo complejo ventricular (R_siguiente)
+18,aVF,QTcF_ms,1,0,0,El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+18,aVF,ST_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+18,aVF,ST_x_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+19,V6,ST_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+19,V6,ST_x_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+20,V4,ST_mm,1,0,0,Punto sin identificar (base_ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1784. Se excluye el pico ambiguo de x=1812
+22,V5,ST_mm,1,0,0,Punto sin identificar (base_ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1735. Se excluye el pico ambiguo de x=1773
+22,V6,ST_mm,2,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+22,V6,ST_x_mm,2,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+23,aVL,RR_ms,2,1,1,Otra deflexión ventricular posible entre las referencias · Falta segundo complejo ventricular (R_siguiente) | Interrupción o salto antes de otra referencia verificable · Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+23,aVL,QTcF_ms,2,1,1,Otra deflexión ventricular posible entre las referencias · RR_ms — Falta segundo complejo ventricular (R_siguiente) | T · segmento interrumpido o sin retorno verificable de T · Interrupción o salto antes de otra referencia verificable · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+24,V3,ST_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+24,V3,ST_x_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+24,V6,ST_mm,1,0,0,Punto sin identificar (base_ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+25,V4,T_ms,3,2,2,Región truncada o salto de tinta; se excluyeron puntos dudosos
+25,V4,QT_ms,3,2,2,Región truncada o salto de tinta; se excluyeron puntos dudosos
+25,II,T_ms,2,1,1,Cambió la selección o el número de ciclos delimitables
+25,II,QT_ms,2,1,1,Cambió la selección o el número de ciclos delimitables
+25,II,RR_ms,1,0,0,El siguiente extremo no tiene evidencia ventricular suficiente · Falta segundo complejo ventricular (R_siguiente)
+25,II,QTcF_ms,1,0,0,El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+25,II,ST_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+25,II,ST_x_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+25,V3,T_ms,1,0,0,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin) | Región truncada o salto de tinta; se excluyeron puntos dudosos"
+25,V3,QT_ms,1,0,0,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+25,V3,ST_x_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+26,I,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+26,I,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+26,III,T_ms,2,1,1,"T · sin extremos y flancos verificables · Punto sin identificar (T_inicio, T_fin) | Región truncada o salto de tinta; se excluyeron puntos dudosos"
+26,III,QT_ms,2,1,1,T · sin extremos y flancos verificables · Punto sin identificar (T_fin) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+27,II,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+27,II,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+27,V2,ST_mm,1,2,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+27,V2,ST_x_mm,1,2,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+28,aVR,T_ms,3,1,1,"T · sin extremos y flancos verificables · Punto sin identificar (T_inicio, T_fin)"
+28,aVR,QT_ms,3,1,1,T · sin extremos y flancos verificables · Punto sin identificar (T_fin)
+28,aVR,RR_ms,1,0,0,Cambio de polaridad. Revisar referencias equivalentes · Falta segundo complejo ventricular (R_siguiente) | Interrupción o salto antes de otra referencia verificable · Falta segundo complejo ventricular (R_siguiente)
+28,aVR,QTcF_ms,1,0,0,T · sin extremos y flancos verificables · Cambio de polaridad. Revisar referencias equivalentes · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente) | Interrupción o salto antes de otra referencia verificable · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+28,II,RR_ms,1,0,0,El siguiente extremo no tiene evidencia ventricular suficiente · Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+28,II,QTcF_ms,1,0,0,El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+28,III,T_ms,2,1,1,"T · picos incompatibles en las dos escalas · Punto sin identificar (T_inicio, T_fin)"
+28,III,QT_ms,2,1,1,T · picos incompatibles en las dos escalas · Punto sin identificar (T_fin)
+29,I,ST_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+29,I,ST_x_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+29,II,RR_ms,1,0,0,Otra deflexión ventricular posible entre las referencias · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+29,II,QTcF_ms,1,0,0,Otra deflexión ventricular posible entre las referencias · RR_ms — Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+29,aVL,T_ms,2,1,1,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)"
+29,aVL,QT_ms,2,1,1,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin)
+31,III,ST_mm,2,1,1,Punto sin identificar (base_ST)
+32,V1,ST_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+32,V1,ST_x_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+32,II,T_ms,1,0,0,"T · sin extremos y flancos verificables · Punto sin identificar (T_inicio, T_fin)"
+32,II,QT_ms,1,0,0,T · sin extremos y flancos verificables · Punto sin identificar (T_fin)
+33,aVL,T_ms,2,0,0,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)"
+33,aVL,QT_ms,2,0,0,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin)
+33,aVL,ST_mm,3,1,1,Cambió la selección o el número de ciclos delimitables
+33,aVL,ST_x_mm,3,1,1,Cambió la selección o el número de ciclos delimitables
+33,V5,ST_mm,2,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1766. Se excluye el pico ambiguo de x=1800 | Sin complejo ventricular delimitable en tinta continua
+33,V5,ST_x_mm,2,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1766. Se excluye el pico ambiguo de x=1800 | Sin complejo ventricular delimitable en tinta continua
+34,V5,T_ms,3,2,2,Región truncada o salto de tinta; se excluyeron puntos dudosos
+34,V5,QT_ms,3,2,2,Región truncada o salto de tinta; se excluyeron puntos dudosos
+34,V5,RR_ms,2,0,0,Cambio de polaridad. Revisar referencias equivalentes · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+34,V5,QTcF_ms,2,0,0,Cambio de polaridad. Revisar referencias equivalentes · RR_ms — Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+34,V5,ST_mm,3,2,2,Región truncada o salto de tinta; se excluyeron puntos dudosos
+34,V5,ST_x_mm,3,2,2,Región truncada o salto de tinta; se excluyeron puntos dudosos
+35,V1,ST_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+35,V1,ST_x_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+35,II,T_ms,1,0,0,Posible complejo cortado en x=359. Se excluye el pico ambiguo de x=395 | Sin complejo ventricular delimitable en tinta continua
+35,II,QT_ms,1,0,0,Posible complejo cortado en x=359. Se excluye el pico ambiguo de x=395 | Sin complejo ventricular delimitable en tinta continua
+35,II,RR_ms,1,0,0,Posible complejo cortado en x=359. Se excluye el pico ambiguo de x=395 | Sin complejo ventricular delimitable en tinta continua
+35,II,QTcF_ms,1,0,0,Posible complejo cortado en x=359. Se excluye el pico ambiguo de x=395 | Sin complejo ventricular delimitable en tinta continua
+35,II,ST_mm,2,0,0,Posible complejo cortado en x=359. Se excluye el pico ambiguo de x=395 | Sin complejo ventricular delimitable en tinta continua
+35,II,ST_x_mm,2,0,0,Posible complejo cortado en x=359. Se excluye el pico ambiguo de x=395 | Sin complejo ventricular delimitable en tinta continua
+35,V2,T_ms,1,0,0,Posible complejo cortado en x=1126. Se excluye el pico ambiguo de x=1153 | Sin complejo ventricular delimitable en tinta continua
+35,V2,QT_ms,1,0,0,Posible complejo cortado en x=1126. Se excluye el pico ambiguo de x=1153 | Sin complejo ventricular delimitable en tinta continua
+35,V2,ST_x_mm,1,0,0,Posible complejo cortado en x=1126. Se excluye el pico ambiguo de x=1153 | Sin complejo ventricular delimitable en tinta continua
+35,V5,T_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+35,V5,QT_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+35,II ritmo,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+35,II ritmo,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+36,I,T_ms,2,1,1,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)"
+36,I,QT_ms,2,1,1,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin)
+36,I,RR_ms,2,1,1,No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+36,I,QTcF_ms,2,1,1,T · segmento interrumpido o sin retorno verificable de T · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+36,I,ST_mm,3,2,2,Cambió la selección o el número de ciclos delimitables
+36,I,ST_x_mm,3,2,2,Cambió la selección o el número de ciclos delimitables
+36,V1,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+36,V1,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+36,V6,ST_mm,2,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+36,V6,ST_x_mm,2,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+37,V4,ST_mm,3,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1863. Se excluye el pico ambiguo de x=1900 | Sin complejo ventricular delimitable en tinta continua
+37,V4,ST_x_mm,3,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1863. Se excluye el pico ambiguo de x=1900 | Sin complejo ventricular delimitable en tinta continua
+37,II ritmo,RR_ms,3,2,2,El siguiente extremo no tiene evidencia ventricular suficiente · Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+37,II ritmo,QTcF_ms,3,2,2,El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+38,I,ST_mm,2,0,0,Punto sin identificar (base_ST)
+38,aVL,T_ms,2,1,1,"T · sin extremos y flancos verificables · Punto sin identificar (T_inicio, T_fin)"
+38,aVL,QT_ms,2,1,1,T · sin extremos y flancos verificables · Punto sin identificar (T_fin)
+38,aVL,RR_ms,2,1,1,Otra deflexión ventricular posible entre las referencias · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+38,aVL,QTcF_ms,1,0,0,T · sin extremos y flancos verificables · QT_ms — Punto sin identificar (T_fin) | T · sin extremos y flancos verificables · Otra deflexión ventricular posible entre las referencias · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+38,III,T_ms,2,1,1,"T · sin extremos y flancos verificables · Punto sin identificar (T_inicio, T_fin) | T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)"
+38,III,QT_ms,2,1,1,T · sin extremos y flancos verificables · Punto sin identificar (T_fin) | T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin)
+39,aVR,ST_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+39,aVR,ST_x_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+39,aVF,ST_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+39,aVF,ST_x_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+41,I,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+41,I,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+41,aVF,T_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+41,aVF,QT_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+41,aVF,ST_mm,1,0,0,Sin complejo ventricular delimitable en tinta continua
+41,aVF,ST_x_mm,1,0,0,Sin complejo ventricular delimitable en tinta continua
+41,II ritmo,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+41,II ritmo,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+42,V1,T_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+42,V1,QT_ms,1,0,0,Sin complejo ventricular delimitable en tinta continua
+42,V1,ST_mm,1,0,0,Sin complejo ventricular delimitable en tinta continua
+42,V1,ST_x_mm,1,0,0,Sin complejo ventricular delimitable en tinta continua
+42,II ritmo,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+42,II ritmo,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+43,aVR,T_ms,1,0,0,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)"
+43,aVR,QT_ms,1,0,0,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin)
+43,aVR,ST_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+43,aVR,ST_x_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+43,III,RR_ms,2,1,1,Cambio de polaridad. Revisar referencias equivalentes · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+43,III,QTcF_ms,2,1,1,Cambio de polaridad. Revisar referencias equivalentes · RR_ms — Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+44,II,ST_mm,1,0,0,"J + 60 ms sin tinta verificable antes de T · Punto sin identificar (base_ST, ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=551. Se excluye el pico ambiguo de x=588"
+44,II,ST_x_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=551. Se excluye el pico ambiguo de x=588
+44,V2,ST_x_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+44,V5,ST_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1671. Se excluye el pico ambiguo de x=1709
+44,V5,ST_x_mm,2,1,1,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1671. Se excluye el pico ambiguo de x=1709
+44,III,ST_mm,1,0,0,Punto sin identificar (base_ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+44,V3,T_ms,3,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1133. Se excluye el pico ambiguo de x=1170 | Posible complejo cortado en x=1349. Se excluye el pico ambiguo de x=1383 | Sin complejo ventricular delimitable en tinta continua
+44,V3,QT_ms,3,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1133. Se excluye el pico ambiguo de x=1170 | Posible complejo cortado en x=1349. Se excluye el pico ambiguo de x=1383 | Sin complejo ventricular delimitable en tinta continua
+44,V3,ST_x_mm,2,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Posible complejo cortado en x=1133. Se excluye el pico ambiguo de x=1170 | Posible complejo cortado en x=1349. Se excluye el pico ambiguo de x=1383 | Sin complejo ventricular delimitable en tinta continua
+44,V6,ST_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+44,V6,ST_x_mm,2,1,1,Cambió la selección o el número de ciclos delimitables
+44,II ritmo,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+44,II ritmo,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+45,I,ST_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+45,I,ST_x_mm,3,2,2,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST)
+45,V2,T_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+45,V2,QT_ms,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+45,V2,ST_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+45,V2,ST_x_mm,1,0,0,Región truncada o salto de tinta; se excluyeron puntos dudosos | Sin complejo ventricular delimitable en tinta continua
+45,aVF,T_ms,3,2,2,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)"
+45,aVF,QT_ms,3,2,2,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin)
+45,aVF,RR_ms,2,1,1,Cambio de polaridad. Revisar referencias equivalentes · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+45,aVF,QTcF_ms,2,1,1,Cambio de polaridad. Revisar referencias equivalentes · RR_ms — Falta segundo complejo ventricular (R_siguiente) | T · segmento interrumpido o sin retorno verificable de T · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+46,I,RR_ms,1,0,0,Cambio de polaridad. Revisar referencias equivalentes · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+46,I,QTcF_ms,1,0,0,Cambio de polaridad. Revisar referencias equivalentes · RR_ms — Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+46,II,ST_mm,2,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+46,II,ST_x_mm,2,1,1,Región truncada o salto de tinta; se excluyeron puntos dudosos
+46,aVL,RR_ms,2,1,1,Otra deflexión ventricular posible entre las referencias · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+46,aVL,QTcF_ms,2,1,1,Otra deflexión ventricular posible entre las referencias · RR_ms — Falta segundo complejo ventricular (R_siguiente) | T · segmento interrumpido o sin retorno verificable de T · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+46,aVF,RR_ms,2,1,1,Otra deflexión ventricular posible entre las referencias · Falta segundo complejo ventricular (R_siguiente) | No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente)
+46,aVF,QTcF_ms,2,1,1,Otra deflexión ventricular posible entre las referencias · RR_ms — Falta segundo complejo ventricular (R_siguiente) | T · segmento interrumpido o sin retorno verificable de T · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+47,V1,ST_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+47,V1,ST_x_mm,1,0,0,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST) | Región truncada o salto de tinta; se excluyeron puntos dudosos
+47,III,T_ms,3,2,2,Cambió la selección o el número de ciclos delimitables
+47,III,QT_ms,3,2,2,Cambió la selección o el número de ciclos delimitables
+47,III,RR_ms,1,0,0,Cambio de polaridad. Revisar referencias equivalentes · Falta segundo complejo ventricular (R_siguiente) | El siguiente extremo no tiene evidencia ventricular suficiente · Falta segundo complejo ventricular (R_siguiente)
+47,III,QTcF_ms,1,0,0,Cambio de polaridad. Revisar referencias equivalentes · RR_ms — Falta segundo complejo ventricular (R_siguiente) | El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente)
+47,III,ST_mm,3,2,2,Cambió la selección o el número de ciclos delimitables
+47,III,ST_x_mm,3,2,2,Cambió la selección o el número de ciclos delimitables

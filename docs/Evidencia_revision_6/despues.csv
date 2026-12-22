@@ -1,0 +1,48 @@
+ECG,regiones,ciclos,P,QRS,T,QT,RR,T_mV,cobertura,kx,ky,velocidad,ganancia,extraccion,advertencias,revisar_T,sin_ciclo,puntos_no_verificados
+1,13,26,24,26,19,19,9,19,0.9934,5.8851,5.9234,25.0,10.0,Continuidad y centro de tinta,,13,2,0
+2,13,29,25,29,28,28,18,28,0.9827,5.9405,5.9276,25.0,10.0,Continuidad y centro de tinta,,9,2,0
+3,13,18,14,18,14,14,7,14,0.9909,5.9448,5.9191,25.0,10.0,Continuidad y centro de tinta,,6,5,0
+4,13,13,12,13,12,12,3,12,0.9902,5.9448,5.9362,25.0,10.0,Continuidad y centro de tinta,Textura o ruido elevado,7,6,0
+5,13,19,16,19,15,15,12,15,0.9944,5.9191,5.9276,25.0,10.0,Continuidad y centro de tinta,,13,5,0
+6,13,20,9,20,18,18,13,18,0.9919,5.9319,5.9276,25.0,10.0,Continuidad y centro de tinta,,11,4,0
+7,13,21,13,21,18,18,12,17,0.992,5.9362,5.9191,25.0,10.0,Continuidad y centro de tinta,,13,4,0
+8,13,27,23,27,25,25,15,25,0.9963,5.8851,5.9105,25.0,10.0,Continuidad y centro de tinta,,9,1,0
+9,13,31,27,31,21,21,17,21,0.9969,5.9362,5.9191,25.0,10.0,Continuidad y centro de tinta,,15,1,0
+10,13,28,20,28,27,27,18,27,0.9877,5.9319,5.9319,25.0,10.0,Continuidad y centro de tinta,,4,2,0
+11,13,28,20,28,27,27,15,27,0.998,5.9191,5.9319,25.0,10.0,Continuidad y centro de tinta,Textura o ruido elevado,14,1,0
+12,13,15,14,15,14,14,9,14,0.9895,5.9362,5.9276,25.0,10.0,Continuidad y centro de tinta,,6,7,0
+13,13,35,33,35,33,33,28,33,0.9981,5.9362,5.9191,25.0,10.0,Continuidad y centro de tinta,Textura o ruido elevado,17,1,0
+14,13,23,18,23,19,19,11,19,0.9934,4.8937,4.8937,25.0,10.0,Continuidad y centro de tinta,,7,2,0
+15,13,13,10,13,8,8,4,8,0.9955,5.9448,5.9276,25.0,10.0,Continuidad y centro de tinta,,3,5,0
+16,13,20,12,20,16,16,3,15,0.9806,5.9578,5.9276,25.0,10,Continuidad y centro de tinta,,8,1,0
+17,13,34,27,34,28,28,18,28,0.9974,5.8851,5.9191,25.0,10.0,Continuidad y centro de tinta,,6,1,0
+18,13,25,22,25,15,15,15,15,0.9817,5.8935,5.9148,25.0,10.0,Continuidad y centro de tinta,,12,2,0
+19,13,20,19,20,20,20,10,20,0.9746,5.8851,5.9191,25.0,10.0,Continuidad y centro de tinta,,13,4,0
+20,13,16,14,16,16,16,9,16,0.9947,5.9234,5.9191,25.0,10.0,Continuidad y centro de tinta,,6,5,0
+21,13,25,22,25,22,22,15,22,0.996,5.9276,5.9191,25.0,10.0,Continuidad y centro de tinta,,6,3,0
+22,13,27,24,27,24,24,13,24,0.9983,5.9148,5.9276,25.0,10.0,Continuidad y centro de tinta,,6,0,0
+23,13,25,18,25,22,22,12,22,0.9967,5.9362,5.9276,25.0,10.0,Continuidad y centro de tinta,,5,1,0
+24,13,21,16,21,20,20,9,20,0.9873,5.9234,5.9362,25.0,10.0,Continuidad y centro de tinta,Textura o ruido elevado,12,2,0
+25,13,23,18,23,20,20,11,20,0.9967,5.9191,5.9276,25.0,10.0,Continuidad y centro de tinta,,11,0,0
+26,13,24,19,24,23,23,14,23,0.997,5.9276,5.9276,25.0,10.0,Continuidad y centro de tinta,,6,4,0
+27,13,27,22,27,25,25,22,25,0.9941,5.9276,5.9234,25.0,10.0,Continuidad y centro de tinta,,13,3,0
+28,13,29,19,29,25,25,13,25,0.9869,5.8808,5.9276,25.0,10.0,Continuidad y centro de tinta,,12,0,0
+29,13,22,14,22,19,19,9,19,0.9976,5.9405,5.9276,25.0,10.0,Continuidad y centro de tinta,Textura o ruido elevado,8,2,0
+30,13,31,25,31,28,28,21,28,0.9994,5.9362,5.9276,25.0,10.0,Continuidad y centro de tinta,,8,1,0
+31,12,22,19,22,19,19,8,19,0.9946,5.8935,5.9191,25.0,10.0,Continuidad y centro de tinta,,12,0,0
+32,13,23,17,23,20,20,11,20,0.9983,5.9191,5.9362,25.0,10.0,Continuidad y centro de tinta,,11,1,0
+33,13,20,17,20,18,18,10,18,0.9942,5.9276,5.9234,25.0,10.0,Continuidad y centro de tinta,,2,3,0
+34,13,30,25,30,29,29,15,29,0.9888,5.9535,5.9191,25.0,10.0,Continuidad y centro de tinta,,10,0,0
+35,13,12,10,12,11,11,0,11,0.9833,5.9319,5.9191,25.0,10.0,Continuidad y centro de tinta,,3,7,0
+36,13,20,15,20,18,18,8,18,0.9971,5.9535,5.9191,25.0,10.0,Continuidad y centro de tinta,,6,3,0
+37,13,24,20,24,22,22,8,22,0.9978,5.9362,5.9276,25.0,10.0,Continuidad y centro de tinta,,8,1,0
+38,13,24,15,24,20,20,14,18,0.994,5.8893,5.902,25.0,10.0,Continuidad y centro de tinta,,12,2,0
+39,13,21,19,21,17,17,8,17,0.9963,5.9362,5.9276,25,10.0,Continuidad y centro de tinta,,3,2,0
+40,13,29,28,29,26,26,13,26,0.9979,5.9234,5.9234,25.0,10.0,Continuidad y centro de tinta,,12,0,0
+41,13,20,14,20,16,16,12,16,0.9964,5.9191,5.9319,25.0,10.0,Continuidad y centro de tinta,,12,4,0
+42,13,34,28,34,31,31,19,31,0.9987,5.8851,5.9191,25.0,10.0,Continuidad y centro de tinta,,18,1,0
+43,13,32,29,32,27,27,18,27,0.999,5.8682,5.9191,25.0,10.0,Continuidad y centro de tinta,,7,0,0
+44,13,21,13,21,18,18,4,16,0.9913,5.9362,5.9276,25.0,10.0,Continuidad y centro de tinta,Tinta de color presente. Revise las anotaciones.,10,3,0
+45,13,20,18,20,16,16,10,16,0.9733,5.9362,5.9276,25.0,10.0,Continuidad y centro de tinta,,9,5,0
+46,13,27,20,27,24,24,11,24,0.9983,5.8851,5.9105,25.0,10.0,Continuidad y centro de tinta,,13,1,0
+47,13,34,29,34,32,32,19,32,0.9897,5.9276,5.9191,25.0,10.0,Continuidad y centro de tinta,,9,0,0

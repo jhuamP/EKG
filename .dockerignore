@@ -1,0 +1,11 @@
+*
+!requirements.txt
+!server.py
+!ecg/
+!ecg/*.py
+!ecg/headers.json
+!web/
+!web/*.html
+!web/*.css
+!web/*.js
+ecg/__pycache__/

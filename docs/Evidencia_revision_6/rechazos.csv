@@ -1,0 +1,71 @@
+parametro,causa,cantidad
+RR_ms,No hay otro complejo en el tramo observado · Falta segundo complejo ventricular (R_siguiente),299
+FC,No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente),299
+P_s,"Punto sin identificar (P_inicio, P_fin)",223
+P_mV,"Punto sin identificar (base_P, P_pico)",223
+PR_ms,Punto sin identificar (P_inicio),223
+QTcF_ms,No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente),211
+QTc_ms,No hay otro complejo en el tramo observado · RR_ms — Falta segundo complejo ventricular (R_siguiente),211
+ST_x_mm,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST),125
+ST_mm,J + 60 ms sin tinta verificable antes de T · Punto sin identificar (ST),121
+RR_ms,Interrupción o salto antes de otra referencia verificable · Falta segundo complejo ventricular (R_siguiente),112
+FC,Interrupción o salto antes de otra referencia verificable · RR_ms — Falta segundo complejo ventricular (R_siguiente),112
+T_mm,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (base_T, T_pico)",110
+T_ms,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_inicio, T_fin)",110
+T_mV,"T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (base_T, T_pico)",110
+QT_ms,T · segmento interrumpido o sin retorno verificable de T · Punto sin identificar (T_fin),110
+QTcF_ms,Interrupción o salto antes de otra referencia verificable · RR_ms — Falta segundo complejo ventricular (R_siguiente),85
+QTc_ms,Interrupción o salto antes de otra referencia verificable · RR_ms — Falta segundo complejo ventricular (R_siguiente),85
+QTcF_ms,T · segmento interrumpido o sin retorno verificable de T · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),84
+QTc_ms,T · segmento interrumpido o sin retorno verificable de T · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),84
+RR_ms,Cambio de polaridad. Revisar referencias equivalentes · Falta segundo complejo ventricular (R_siguiente),79
+FC,Cambio de polaridad. Revisar referencias equivalentes · RR_ms — Falta segundo complejo ventricular (R_siguiente),79
+QTcF_ms,Cambio de polaridad. Revisar referencias equivalentes · RR_ms — Falta segundo complejo ventricular (R_siguiente),74
+QTc_ms,Cambio de polaridad. Revisar referencias equivalentes · RR_ms — Falta segundo complejo ventricular (R_siguiente),74
+RR_ms,El siguiente extremo no tiene evidencia ventricular suficiente · Falta segundo complejo ventricular (R_siguiente),54
+FC,El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente),54
+QTcF_ms,El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente),52
+QTc_ms,El siguiente extremo no tiene evidencia ventricular suficiente · RR_ms — Falta segundo complejo ventricular (R_siguiente),52
+T_mm,"T · sin extremos y flancos verificables · Punto sin identificar (base_T, T_pico)",27
+T_ms,"T · sin extremos y flancos verificables · Punto sin identificar (T_inicio, T_fin)",27
+T_mV,"T · sin extremos y flancos verificables · Punto sin identificar (base_T, T_pico)",27
+QT_ms,T · sin extremos y flancos verificables · Punto sin identificar (T_fin),27
+QTcF_ms,T · segmento interrumpido o sin retorno verificable de T · Interrupción o salto antes de otra referencia verificable · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),26
+QTc_ms,T · segmento interrumpido o sin retorno verificable de T · Interrupción o salto antes de otra referencia verificable · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),26
+ST_mm,Punto sin identificar (base_ST),24
+QTcF_ms,T · sin extremos y flancos verificables · QT_ms — Punto sin identificar (T_fin),17
+QTc_ms,T · sin extremos y flancos verificables · QT_ms — Punto sin identificar (T_fin),17
+RR_ms,Otra deflexión ventricular posible entre las referencias · Falta segundo complejo ventricular (R_siguiente),11
+FC,Otra deflexión ventricular posible entre las referencias · RR_ms — Falta segundo complejo ventricular (R_siguiente),11
+QTcF_ms,Otra deflexión ventricular posible entre las referencias · RR_ms — Falta segundo complejo ventricular (R_siguiente),10
+QTc_ms,Otra deflexión ventricular posible entre las referencias · RR_ms — Falta segundo complejo ventricular (R_siguiente),10
+T_mm,"T · picos incompatibles en las dos escalas · Punto sin identificar (base_T, T_pico)",6
+T_ms,"T · picos incompatibles en las dos escalas · Punto sin identificar (T_inicio, T_fin)",6
+T_mV,"T · picos incompatibles en las dos escalas · Punto sin identificar (base_T, T_pico)",6
+QT_ms,T · picos incompatibles en las dos escalas · Punto sin identificar (T_fin),6
+T_mm,Punto sin identificar (base_T),6
+T_mV,Punto sin identificar (base_T),6
+ST_mm,"J + 60 ms sin tinta verificable antes de T · Punto sin identificar (base_ST, ST)",4
+QTcF_ms,T · sin extremos y flancos verificables · Cambio de polaridad. Revisar referencias equivalentes · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),4
+QTc_ms,T · sin extremos y flancos verificables · Cambio de polaridad. Revisar referencias equivalentes · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),4
+P_mV,Punto sin identificar (base_P),4
+QTcF_ms,T · picos incompatibles en las dos escalas · QT_ms — Punto sin identificar (T_fin),3
+QTc_ms,T · picos incompatibles en las dos escalas · QT_ms — Punto sin identificar (T_fin),3
+QTcF_ms,T · sin extremos y flancos verificables · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),2
+QTc_ms,T · sin extremos y flancos verificables · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),2
+QTcF_ms,T · picos incompatibles en las dos escalas · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),2
+QTc_ms,T · picos incompatibles en las dos escalas · No hay otro complejo en el tramo observado · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),2
+QTcF_ms,T · sin extremos y flancos verificables · El siguiente extremo no tiene evidencia ventricular suficiente · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),2
+QTc_ms,T · sin extremos y flancos verificables · El siguiente extremo no tiene evidencia ventricular suficiente · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),2
+QTcF_ms,T · sin extremos y flancos verificables · Interrupción o salto antes de otra referencia verificable · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),1
+QTc_ms,T · sin extremos y flancos verificables · Interrupción o salto antes de otra referencia verificable · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),1
+QTcF_ms,T · picos incompatibles en las dos escalas · Cambio de polaridad. Revisar referencias equivalentes · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),1
+QTc_ms,T · picos incompatibles en las dos escalas · Cambio de polaridad. Revisar referencias equivalentes · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),1
+QTcF_ms,T · sin extremos y flancos verificables · Otra deflexión ventricular posible entre las referencias · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),1
+QTc_ms,T · sin extremos y flancos verificables · Otra deflexión ventricular posible entre las referencias · QT_ms — Punto sin identificar (T_fin) · RR_ms — Falta segundo complejo ventricular (R_siguiente),1
+incidencia de método,dwt ValueError menos de cuatro referencias continuas,982
+incidencia de método,cwt ValueError menos de cuatro referencias continuas,982
+incidencia de método,dwt ValueError The data length is too small to be segmented.,54
+incidencia de método,cwt ValueError The data length is too small to be segmented.,54
+incidencia de método,seg sin regiones verificables,4
+incidencia de método,cwt ValueError max() iterable argument is empty,3
